@@ -1,0 +1,79 @@
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #dff7df, #d9ecff);
+  color:#123;
+}
+header{
+  background: #5cb663;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:10px;
+  font-weight:bold;
+}
+section{
+  background:white;
+  margin:20px;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+.hero{
+  text-align:center;
+}
+img{
+  width:180px;
+  border-radius:50%;
+  display:block;
+  margin:auto;
+}
+button{
+  background:#2b7cff;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:10px;
+  cursor:pointer;
+}
+button:hover{
+  background:#3691ad;
+}
+footer{
+  background:#449fa5;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+
+/* PEGA ESTO EN style.css */
+
+.logo-box{
+  width:70px;
+  height:70px;
+  background:white;
+  color:#1f7a5c;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+  margin:0 auto 10px auto;
+  font-size:20px;
+}
+
+.subtitulo{
+  margin-top:10px;
+  font-size:14px;
+}
+
+input, textarea{
+  width:90%;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}

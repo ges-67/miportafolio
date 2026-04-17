@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Personal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+
+<div class="logo-box">
+   <img src="iconodegato.jpg" alt="Logo">
+</div>
+  <h1>Mi Página Personal</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#quien">¿Quién soy?</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#metas">Metas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <h2>Hola, soy Génesis</h2>
+  <p>Bienvenido/a a mi sitio web personal.</p>
+  <button onclick="mensaje()">Haz clic aquí</button>
+</section>
+
+<section id="quien">
+  <h2>¿Quién soy yo?</h2>
+  <img src="gato.jpg" alt="Foto">
+  <p>Mi nombre es Génesis Noelia Ortiz Isabel, tengo 15 años y soy estudiante. Me gusta aprender cosas nuevas y expresarme de forma creativa.</p>
+  <h3>Más sobre mí</h3>
+  <p>Soy una persona tranquila, responsable y con ganas de superarme cada día.</p>
+</section>
+
+<section id="hobbies">
+  <h2>Mis hobbies</h2>
+  <ul>
+    <li>Escuchar música</li>
+    <li>Jugar badminton</li>
+    <li>Leer libros</li>
+    <li>Dibujar</li>
+    <li>Ver series</li>
+  </ul>
+  <h4>Libro favorito</h4>
+  <p>Uno de los libros que me gusta es El diario de Anne Frank.</p>
+</section>
+
+<section id="metas">
+  <h2>Mis metas</h2>
+  <ol>
+    <li>Terminar mis estudios con buenas notas</li>
+    <li>Aprender más sobre tecnología</li>
+    <li>Ser una profesional exitosa</li>
+  </ol>
+  <h5>Frase favorita</h5>
+  <p>"La perseverancia es la capacidad frime y constante de continuar hacia una meta a pesar de los obstáculos, desánimos y dificultades".
+    -Diana Velez.
+  </p>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Puedes visitar esta página cuando quieras.</p>
+  <a href="https://github.com/" target="_blank">Visitar GitHub</a>
+  <h6>Gracias por visitar jej</h6>
+</section>
+</main>
+
+
+<section id="formulario">
+  <h2>Formulario de visita</h2>
+
+  <form>
+    <label for="nombre">Nombre:</label><br>
+    <input type="text" id="nombre" placeholder="Escribe tu nombre"><br><br>
+
+    <label for="color">Color favorito:</label><br>
+    <input type="text" id="color" placeholder="Ejemplo: azul"><br><br>
+
+    <label for="opinion">¿Qué te pareció mi página?</label><br>
+    <textarea id="opinion" rows="4"></textarea><br><br>
+
+    <button type="button" onclick="enviarFormulario()">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>Made by Génesis Noelia Ortiz Isabel - 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
